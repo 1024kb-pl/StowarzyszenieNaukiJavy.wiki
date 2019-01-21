@@ -17,4 +17,4 @@
 # Inne informacje
 * Jakikolwiek interfejs, może być w konsoli, JavaFx 
 * Zapisywanie danych w bazie danych lub pliku (najlepiej binarnym)
-* 
+* Warto będzie hashować hasła np. https://pl.wikipedia.org/wiki/MD5
