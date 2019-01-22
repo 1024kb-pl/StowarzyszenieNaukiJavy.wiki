@@ -18,3 +18,9 @@ Jasne, na tym polega to stowarzyszenie.
 
 ### Czy są ściśle określone wymagania technologiczne w projektach?
 Nie, projekty zawierają tylko listę wymagań funkcjonalnych - czyli tego co aplikacja ma potrafić. Nikogo nie interesuje czy użyjesz bazy SQL, noSQL czy może pliku. Wszystko zależy od Ciebie, jeśli chcesz się czegoś to użyj tego - jeśli nie wiesz czego użyć to zapytaj innych w zakładce Issues: https://github.com/1024kb-pl/StowarzyszenieNaukiJavy/issues .
+
+### Jak wstawić kod w komentarzu na github?
+https://help.github.com/articles/creating-and-highlighting-code-blocks/
+
+### Jak stworzyć issue na podstawie fragmentu kodu?
+https://help.github.com/articles/opening-an-issue-from-code/
