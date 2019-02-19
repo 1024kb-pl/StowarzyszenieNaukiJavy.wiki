@@ -7,7 +7,7 @@ Poniżej znajdziesz listę projektów do wykoniania. Wybierz interesujący Cię 
 5. [Logger](https://github.com/1024kb-pl/StowarzyszenieNaukiJavy/wiki/Logger)
 6. Mail Collector
 7. Email Task
-8. Library
+8. [Library](https://github.com/1024kb-pl/StowarzyszenieNaukiJavy/wiki/Library)
 9. Simple P2P Chat
 10. Server-side chat
 11. File translater
